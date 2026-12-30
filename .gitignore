@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+secrets.toml
+
+# Data and generated artifacts (do not commit restricted MIMIC-III data)
+*.csv
+*.parquet
+*.joblib
+*.pkl
+*.pickle
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

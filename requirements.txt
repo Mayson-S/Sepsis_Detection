@@ -1,0 +1,13 @@
+# Python packages used by the existing notebook
+pandas
+numpy
+scikit-learn
+joblib
+fastapi
+uvicorn
+nest-asyncio
+pydantic
+requests
+openai
+streamlit
+plotly
