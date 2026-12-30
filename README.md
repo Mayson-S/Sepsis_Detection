@@ -80,7 +80,7 @@ Do not upload MIMIC-III files, patient-level records, API keys, or other sensiti
 ## Documentation
 
 - [User Manual (PDF)](User%20Manual.pdf) – setup, configuration, execution, and usage instructions.
-- [Illustrated User Guide](docs/User_Guide.md) – screenshots and explanations of the application interface.
+- [Illustrated User Guide](User_Guide.md) – screenshots and explanations of the application interface.
 
 ## Limitations
 
