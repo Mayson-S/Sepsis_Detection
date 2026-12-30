@@ -56,7 +56,7 @@ The Streamlit interface contains six main pages:
 | `source_code.zip` | Contains the original Google Colab notebook, `SepsisDetection_2026.ipynb`. |
 | `requirements.txt` | Python dependencies used by the project. |
 | `User Manual.pdf` | Instructions for setup, execution, and system usage. |
-| `docs/User_Guide.md` | Illustrated guide to the six Streamlit pages. |
+| `User_Guide.md` | Illustrated guide to the six Streamlit pages. |
 | `images/` | Screenshots used in the illustrated guide. |
 
 ## Getting Started
