@@ -111,12 +111,15 @@ After Stage 4 starts the FastAPI server and Stage 5 starts Streamlit, the notebo
 
 Open the Streamlit URL in your browser to access the application.
 
-## User Manual
+## User Manual and Illustrated Interface Guide
 
-For detailed instructions, screenshots, system requirements, execution steps, and explanations of the interface, see:
+For detailed instructions on installation, configuration, execution, and system usage, see the user manual:
 
-**[User Manual.pdf](User%20Manual.pdf)**
+[**User Manual.pdf**](User%20Manual.pdf)
 
+For a visual walkthrough of the Streamlit application, including screenshots and explanations of all six interface pages, see:
+
+[**Illustrated User Guide – View Screenshots**](docs/User_Guide.md)
 ## Important Notes
 
 - This is an academic project and a prototype for sepsis risk assessment. It is not a certified medical device and must not be used as a substitute for professional clinical judgment.
